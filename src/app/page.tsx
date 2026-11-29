@@ -18,6 +18,9 @@ const heroMeta = [
 export default function Home() {
   return (
     <main id="main" tabIndex={-1}>
+      <div className="brand-intro" aria-hidden="true">
+        <Image className="brand-intro-mark" src="/mark.svg" alt="" width={39} height={39} priority />
+      </div>
       <JsonLd value={{
         "@context": "https://schema.org", "@type": "Person", name: profile.shortName, description: profile.introduction,
         ...(siteUrl ? { url: siteUrl } : {}), sameAs: [profile.github, profile.linkedin].filter(Boolean),

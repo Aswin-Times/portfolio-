@@ -9,7 +9,7 @@ The homepage moves from a large typographic introduction to a narrow editorial b
 | Dark theme | Charcoal `#201e1a`, text `#f5eee3`, secondary text `#c1b5a5`, salmon `#ff967a`. |
 | Layout | Shared 1350px content maximum, fluid page gutters and spacing. Adaptation points at 1000, 775, 640 and 370px. |
 | Hierarchy | Display headlines, narrow reading measures, fine rules, numbered projects and high-contrast actions. |
-| Motion | Small hero entrances and preview emphasis, with reduced-motion support. Opening the palette and mobile menu uses short transitions. |
+| Motion | An AR monogram reveal on the first homepage visit in a tab, small hero entrances, and preview emphasis. The intro skips deep links and respects reduced-motion preferences. Opening the palette and mobile menu uses short transitions. |
 | Components | The header, footer, links, project visuals, architecture controls and metadata share the same token set. |
 | Identity | An original AR monogram and a circuit illustration organize the identity around problem, system and evidence. |
 
