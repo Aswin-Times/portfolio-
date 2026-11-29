@@ -15,7 +15,7 @@ export const profile = {
   institution: "Sri Shakthi Institute of Engineering and Technology",
   community,
   github: "https://github.com/Aswin-Times",
-  email: "",
+  email: "aswin.r2511@gmail.com",
   linkedin: "https://www.linkedin.com/in/aswin-r-7216603b9",
   resume: "",
   portrait: "",
