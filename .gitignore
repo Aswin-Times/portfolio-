@@ -1,0 +1,12 @@
+/node_modules/
+/.next/
+/out/
+/sites-build/
+/.netlify/
+/.vercel/
+*.tsbuildinfo
+.env*
+!.env.example
+next-env.d.ts
+/docs/screenshots/reference-*.jpg
+/public/social/
