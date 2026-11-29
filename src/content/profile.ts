@@ -14,7 +14,7 @@ export const profile = {
   community: "CodeStreak",
   github: "https://github.com/Aswin-Times",
   email: "",
-  linkedin: "",
+  linkedin: "https://www.linkedin.com/in/aswin-r-7216603b9",
   resume: "",
   portrait: "",
   availability: "",

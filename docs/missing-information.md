@@ -3,7 +3,7 @@
 Add confirmed information in `src/content/profile.ts`.
 
 - [ ] Professional email address approved for public use.
-- [ ] LinkedIn profile URL.
+- [x] LinkedIn profile URL.
 - [ ] Current résumé in PDF format.
 - [ ] Approved real portrait and permission to publish it.
 - [ ] Availability wording, if desired.
