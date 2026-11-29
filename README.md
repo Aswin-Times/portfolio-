@@ -39,7 +39,7 @@ For Netlify, use the checked-in `netlify.toml` and a project base directory poin
 
 Hosting references are available in the [Netlify framework guide](https://docs.netlify.com/build/frameworks/overview/#nextjs) and [Vercel project configuration](https://vercel.com/docs/project-configuration/vercel-json).
 
-Set `SITE_URL` to the final HTTPS origin in the host’s build environment. It supplies canonical URLs, absolute social metadata and the sitemap. Set `SITE_INDEXABLE=true` on a public site intended for indexing. Leave it unset for private previews. `.env.example` documents the settings. The build generates seven local 1200 × 630 sharing images from the project registry.
+The production HTTPS origin supplies canonical URLs, absolute social metadata and the sitemap. Vercel can supply that origin and the production environment automatically. Set `SITE_URL` to override the origin. On other hosts, set `SITE_INDEXABLE=true` for a site intended for public indexing. Use `SITE_INDEXABLE=false` to disable indexing explicitly. `.env.example` documents the settings. The build generates seven local 1200 × 630 sharing images from the project registry.
 
 ## Design and verification
 

@@ -35,6 +35,7 @@ export const profile = {
     "Intelligent automation", "Evidence-based software verification", "Human-centered software", "Full-stack product engineering",
   ],
   achievements: [
+    { date: "2026", title: "Most Deployable Award", venue: "GDG Coimbatore · Tech for Good hackathon", detail: "Won with CodeStreak for ScreenSaathi, a voice-guided Android accessibility copilot." },
     { date: "2026", title: "FAR AWAY 2026", venue: "Thapar Institute of Engineering and Technology", detail: "Team leader. Cleared Round 1 and selected for Round 2." },
     { date: "2026", title: "Hackyard Build 2026", venue: "Final event associated with IIT Guwahati", detail: "Selected participant." },
     { date: "SEP & OCT 2026", title: "HackerRank Orchestrate", venue: "Online", detail: "Participant in the September and October editions." },

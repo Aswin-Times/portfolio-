@@ -1,8 +1,12 @@
 import type { Metadata } from "next";
 import { profile } from "@/content/profile";
 
-export const siteUrl = process.env.SITE_URL ? new URL(process.env.SITE_URL).origin : undefined;
-export const indexable = Boolean(siteUrl && process.env.SITE_INDEXABLE === "true");
+const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+const configuredUrl = process.env.SITE_URL || (vercelHost ? "https://" + vercelHost : undefined);
+const indexingPreference = process.env.SITE_INDEXABLE ?? (process.env.VERCEL_ENV === "production" ? "true" : "false");
+
+export const siteUrl = configuredUrl ? new URL(configuredUrl).origin : undefined;
+export const indexable = Boolean(siteUrl && indexingPreference === "true");
 export const base = siteUrl ? new URL(siteUrl) : undefined;
 export const homeTitle = "ASWIN R — AI & Full-Stack Developer";
 
