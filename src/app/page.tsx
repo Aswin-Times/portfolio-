@@ -102,12 +102,13 @@ export default function Home() {
             <div>
               <h2 id="contact-title">Have something<br className="contact-break" /> worth building<span className="period">?</span></h2>
               <p>I’m interested in meaningful projects, software engineering opportunities, and conversations with people who enjoy building things.</p>
-              <div className="contact-links">
-                {profile.email && <><a className="button button-primary" href={"mailto:" + profile.email}>{profile.email}<ArrowRight size={17} /></a><CopyEmail address={profile.email} /></>}
-                <ExternalLink className={profile.email ? "button button-secondary" : "button button-primary"} href={profile.github}><GitFork size={18} aria-hidden="true" /> Find me on GitHub</ExternalLink>
-                {profile.linkedin && <ExternalLink className="button button-secondary" href={profile.linkedin}>LinkedIn</ExternalLink>}
-                {profile.resume && <a className="button button-secondary" href={profile.resume} download>Download resume<ArrowDown size={17} /></a>}
-              </div>
+              {(profile.email || profile.linkedin || profile.resume) && (
+                <div className="contact-links">
+                  {profile.linkedin && <ExternalLink className="button button-primary" href={profile.linkedin}>Connect on LinkedIn</ExternalLink>}
+                  {profile.email && <><a className={profile.linkedin ? "button button-secondary" : "button button-primary"} href={"mailto:" + profile.email}>{profile.email}<ArrowRight size={17} /></a><CopyEmail address={profile.email} /></>}
+                  {profile.resume && <a className="button button-secondary" href={profile.resume} download>Download resume<ArrowDown size={17} /></a>}
+                </div>
+              )}
             </div>
             <details className="developer-note">
               <summary aria-label="Open developer note"><Code2 size={21} aria-hidden="true" /></summary>
